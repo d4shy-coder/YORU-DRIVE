@@ -3,7 +3,7 @@
 A massive open-world Tokyo night action, driving, and flight game created by **d4shy-coder** using **Arena AI**.
 
 ## 🎮 Play the Game
-* **Play Online:** [Click here to play YORU DRIVE](yoru-drive.netlify.app)
+* **Play Online:** [Click here to play YORU DRIVE](d4shy-coder.github.io/YORU-DRIVE/)
 
 ## ✨ Features
 * **Big Open-World Tokyo:** Explore a sprawling, neon-lit Tokyo city at night with complete freedom.
