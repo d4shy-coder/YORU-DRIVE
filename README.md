@@ -4,7 +4,7 @@ A massive open-world Tokyo night action, driving, and flight game created and de
 
 🎮 Play the Game
 
-• Play Online: Launch YORU DRIVE directly in your browser on Arena.
+• Play Online: Click here to play YORU DRIVE
 
 ✨ Features
 
